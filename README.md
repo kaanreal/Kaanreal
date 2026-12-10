@@ -43,12 +43,12 @@
 ```text
 📂 latest projects
 
+├── 🌸 osu-tag
 ├── 🌸 rayman-legends-native-fps
 ├── 🌸 henkan
 ├── 🌸 MagicMirror
 ├── 🌸 trustmechordjack
 ├── 🌸 pounce
-├── 🌸 stayalive
 ```
 <!-- END_SECTION:projects -->
 
